@@ -1,0 +1,10 @@
+# PyCharm/IDEA
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+assets/
+/test_results/
+/test-results/
